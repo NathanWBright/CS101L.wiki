@@ -1,14 +1,9 @@
 # The Assignment
 
-Slots: In this program you are going to simulate a slot machine in Pierson Hall. The slot machine has 3 reels and each reel will have numbers ranging from 1 to 10. The user can choose how many chips they start out with. They are allowed to wager between 1 to the amount of bank they currently have on each spin. If they match 3 numbers, they will win 10 times their wager. If they match 2 numbers they will win 3 times their wager.
+The Linda Hall library wants to come up with a new library card numbering system for students.  The card number’s first 5 characters are A-Z, which will normally be the first five characters of the student’s name.  The next character at index 5is a string value either 1, 2, or 3 which represents the different schools; SCE, School of Law, or College of arts and Sciences.  The character at index 6 is either 1, 2, 3, or 4.  These are the grade levels; Freshman, Sophomore, Junior, and Senior. The next 2 characters are 0-9, and the last character at index 9 is the check digit to verify the previous values.  The last character is also 0-9.
 
 # Process
 
-![](https://github.com/NathanWBright/CS101L/blob/main/Assignment_4/Screenshots/Lab%204%20Demonstration%201.PNG?raw=true)
-![](https://github.com/NathanWBright/CS101L/blob/main/Assignment_4/Screenshots/Lab%204%20Demonstration%202.PNG?raw=true)
+![](https://raw.githubusercontent.com/NathanWBright/CS101L/main/Assignment_5/Screenshots/Lab%205%20Demonstration.PNG)
 
-My skills have improved since the last lab, so I did not have much difficulty in generating the program.
-
-The first image demonstrates different inputs for the question of how many chips the players would like to start with. If they enter an invalid value they are asked to answer again. After that some wagers and some repeated fails are generated until the player runs out of tokens. Stats are printed and the player is asked to try again. If an invalid response is given the question is asked again, and if they say yes, the program resets.
-
-The second image demonstrates more wagers, but this time one is actually won and the calculation is demonstrated as an addition to the bank. Once the player runs out, the player decides to quit, and the program halts.
+The previous image demonstrates every error handling message, and at the end a correctly entered ID which displays the ID holders school and grade. At the very end, a blank input was entered and the program ends.
