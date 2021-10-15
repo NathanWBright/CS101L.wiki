@@ -6,6 +6,6 @@ We need you to write a utility that Encodes and Decodes a Cipher.
 
 # Process
 
-![](https://raw.githubusercontent.com/NathanWBright/CS101L/main/Assignment_5/Screenshots/Lab%205%20Demonstration.PNG)
+![](https://raw.githubusercontent.com/NathanWBright/CS101L/main/Assignment_6/Screenshots/Lab%206%20Demonstration.PNG)
 
 The code is a fair bit more complex than the program itself. Demonstrated is what every type of input will do in the menu, and error handling for if a non-numerical value is entered for shifting the letters. Beyond that standard inputs are entered and standard responses are produced!
