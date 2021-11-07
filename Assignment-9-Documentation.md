@@ -5,7 +5,9 @@ You’ll read in a datafile containing crime information for 2019.  You will nee
 # Process
 
 ![](https://raw.githubusercontent.com/NathanWBright/CS101L/main/Assignment_9/Screenshots/Lab%20Demonstration%202.PNG)
+
 The bulk of my program exists inside these functions. reports_list is a csv file that was converted into a list format. This list is iterated through in each function to create a dictionary which features the date, month, or offense, and the number of times a crime of that type or time occurred. 
 
 Example Output:
+
 ![](https://raw.githubusercontent.com/NathanWBright/CS101L/main/Assignment_9/Screenshots/Lab%209%20Demonstration.PNG)
